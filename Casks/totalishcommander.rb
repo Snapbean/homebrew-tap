@@ -1,8 +1,8 @@
 # Template for Casks/totalishcommander.rb in Snapbean/homebrew-tap; .github/workflows/release.yml
-# fills in 0.1.0 and 0639ba59cbbd195b40783b280f0551e3b5ba4b07551aef6b44916ebeef0f645f and pushes it there.
+# fills in 0.1.1 and cca0d822ef72d5c40d0eb26b040c77d981edf0885da89921905819b0db303d35 and pushes it there.
 cask "totalishcommander" do
-  version "0.1.0"
-  sha256 "0639ba59cbbd195b40783b280f0551e3b5ba4b07551aef6b44916ebeef0f645f"
+  version "0.1.1"
+  sha256 "cca0d822ef72d5c40d0eb26b040c77d981edf0885da89921905819b0db303d35"
 
   url "https://github.com/Snapbean/TotalishCommander/releases/download/v#{version}/TotalishCommander-#{version}.zip"
   name "TotalishCommander"
